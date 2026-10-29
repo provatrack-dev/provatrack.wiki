@@ -68,7 +68,7 @@ Prioridade: **Alta** = essencial para o sistema funcionar; **Média** = importan
 | RN01 | Um atleta só pode ter **um** resultado por prova. |
 | RN02 | O atleta pode não ter equipe (atleta avulso). |
 | RN03 | Ao excluir uma equipe, os atletas dela continuam cadastrados, como avulsos. |
-| RN04 | Atleta ou prova que já tenha resultado lançado não pode ser excluído. |
+| RN04 | Ao excluir um atleta ou uma prova, os resultados ligados a ele também são excluídos. O sistema deve pedir confirmação antes de excluir. |
 | RN05 | O ranking geral ordena os atletas pela soma de pontos, do maior para o menor. |
 | RN06 | Só o Organizador logado pode cadastrar, editar ou excluir dados. As contas são criadas pelo administrador no Django Admin (não há cadastro pelo público). |
 
