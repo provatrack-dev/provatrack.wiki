@@ -25,7 +25,7 @@ O ProvaTrack é um sistema web para gerenciar provas de ciclismo e atletismo: eq
 
 ### 1.4 Referências
 - Proposta de Projeto de Desenvolvimento de Sistemas Web (IFRN)
-- [[Entidades]] · [[Layout base]] · [[Protótipos]]
+- [[Entidades]] · [[Layout base]] · [[Protótipos|Prototipos]]
 - [[Casos de uso]]
 
 ## 2. Posicionamento

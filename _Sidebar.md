@@ -4,6 +4,6 @@
 - [[Requisitos]]
 - [[Casos de uso]]
 - [[Entidades]]
-- [[Protótipos]]
+- [[Protótipos|Prototipos]]
 - [[Layout base]]
-- [[Organização do projeto]]
+- [[Organização do projeto|Organizacao-do-projeto]]

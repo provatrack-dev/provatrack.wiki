@@ -9,9 +9,9 @@ Sistema web para gerenciar provas de ciclismo e atletismo: atletas, equipes, pro
 | [[Requisitos]] | Requisitos funcionais, regras de negócio e requisitos não funcionais |
 | [[Casos de uso]] | Diagrama de casos de uso, atores e descrição dos principais casos |
 | [[Entidades]] | Models, campos e relacionamentos |
-| [[Protótipos]] | Telas prototipadas de todo o sistema |
+| [[Protótipos|Prototipos]] | Telas prototipadas de todo o sistema |
 | [[Layout base]] | Paleta, fonte, navbar e rodapé |
-| [[Organização do projeto]] | Sprints, divisão de tarefas e fluxo de trabalho no GitHub |
+| [[Organização do projeto|Organizacao-do-projeto]] | Sprints, divisão de tarefas e fluxo de trabalho no GitHub |
 
 ## Links
 
