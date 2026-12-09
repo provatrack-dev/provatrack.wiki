@@ -26,6 +26,8 @@ Equipe, Atleta, Prova e Resultado.
 | modalidade | Escolha | Ciclismo ou Atletismo |
 | equipe | Chave estrangeira (Equipe) | Opcional, pode ser atleta avulso |
 
+O cadastro é feito pelo próprio atleta (formulário aberto, sem login). O Organizador pode corrigir ou excluir cadastros.
+
 ## 3. Prova
 
 | Campo | Tipo | Observação |
@@ -57,6 +59,12 @@ Regra: um atleta só pode ter um resultado por prova.
 - **Resultado pertence a Prova** (N para 1): uma prova gera vários resultados, um por atleta participante.
 - **Atleta e Prova** (N para N): a tabela Resultado faz essa ligação e guarda posição, tempo e pontos.
 
+## O que acontece ao excluir
+
+- **Equipe:** os atletas dela continuam cadastrados, como atletas avulsos (`SET_NULL`).
+- **Atleta:** os resultados dele também são apagados (`CASCADE`), com confirmação antes.
+- **Prova:** os resultados dela também são apagados (`CASCADE`), com confirmação antes.
+
 ## Observação sobre o login
 
-O login (tela da issue #3) usará o sistema de usuários que o Django já traz pronto, sem entidade extra.
+O login usa o sistema de usuários que o Django já traz pronto, sem entidade extra. Só o Organizador tem conta, criada pelo administrador no Django Admin. O atleta não precisa de login para se cadastrar.
